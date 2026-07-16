@@ -1,0 +1,308 @@
+.footer-section {
+  background: #000;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+}
+
+
+.footer-newsletter {
+  padding: 55px 0 30px;
+  border-bottom: 1px solid #292929;
+}
+
+.footer-newsletter h2 {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: 42px;
+  font-weight: 600;
+}
+
+.footer-newsletter p {
+  max-width: 430px;
+  margin: 0;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.newsletter-input {
+  height: 53px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #393939;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.newsletter-input input {
+  width: 100%;
+  height: 100%;
+  padding: 0 15px;
+  color: #fff;
+  background: transparent;
+  border: none;
+  outline: none;
+
+  font-family: "Montserrat", sans-serif;
+
+  font-size: 12px;
+}
+
+.newsletter-input input::placeholder {
+  color: #fff;
+}
+
+.newsletter-input button {
+  width: 55px;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #fff;
+
+  background: transparent;
+
+  border: none;
+
+  cursor: pointer;
+}
+
+.newsletter-input button svg {
+  font-size: 29px;
+}
+
+.footer-main {
+  padding: 78px 0 50px;
+}
+
+.footer-about h2 {
+  margin: 0 0 20px;
+
+  color: #fff;
+
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.footer-about p {
+  max-width: 430px;
+
+  margin: 0;
+
+  color: #fff;
+
+  font-size: 12px;
+  line-height: 2;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  margin: 0 0 24px;
+
+  color: #fff;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-links a {
+  margin-bottom: 18px;
+
+  color: #fff;
+
+  font-size: 11px;
+
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #ff806d;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 17px;
+  color: #fff;
+  font-size: 11px;
+}
+
+.footer-contact-item svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+  font-size: 16px;
+}
+
+.footer-bottom {
+  padding: 20px 0;
+  border-top: 1px solid #292929;
+}
+
+.footer-bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #fff;
+  font-size: 11px;
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-socials a {
+  color: #fff;
+  font-size: 18px;
+  transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: #ff806d;
+}
+
+@media (max-width: 991px) {
+  .footer-newsletter {
+    padding: 45px 0 30px;
+  }
+
+  .footer-newsletter h2 {
+    font-size: 36px;
+  }
+
+  .footer-main {
+    padding: 55px 0 40px;
+  }
+
+  .footer-about h2 {
+    font-size: 34px;
+  }
+
+  .footer-about p {
+    line-height: 1.8;
+  }
+}
+
+
+@media (max-width: 767px) {
+  .footer-newsletter {
+    padding: 40px 0 28px;
+  }
+
+  .footer-newsletter h2 {
+    font-size: 32px;
+  }
+
+  .footer-newsletter p {
+    font-size: 11px;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+  }
+
+  .newsletter-input {
+    height: 50px;
+  }
+
+  .footer-main {
+    padding: 45px 0 30px;
+  }
+
+  .footer-about {
+    margin-bottom: 40px;
+  }
+
+  .footer-about h2 {
+    font-size: 32px;
+  }
+
+  .footer-about p {
+    max-width: 100%;
+
+    font-size: 11px;
+
+    line-height: 1.9;
+  }
+
+  .footer-links {
+    margin-bottom: 38px;
+  }
+
+  .footer-links h3,
+  .footer-contact h3 {
+    margin-bottom: 20px;
+  }
+
+  .footer-contact-item {
+    font-size: 10px;
+  }
+
+  .footer-bottom {
+    padding: 20px 0;
+  }
+
+  .footer-bottom-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-bottom p {
+    font-size: 9px;
+
+    line-height: 1.6;
+  }
+
+  .footer-socials {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 400px) {
+  .footer-newsletter h2 {
+    font-size: 28px;
+  }
+
+  .footer-about h2 {
+    font-size: 28px;
+  }
+
+  .footer-about p {
+    font-size: 10px;
+  }
+
+  .newsletter-input input {
+    font-size: 10px;
+  }
+
+  .footer-socials {
+    gap: 15px;
+  }
+}
+
+.footer-contact-item a {
+  color: inherit;
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+}
+
+.footer-contact-item a:hover {
+  color: #ff806d;
+}
