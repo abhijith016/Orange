@@ -6,8 +6,6 @@
   overflow: hidden;
 }
 
-/* Background Text */
-
 .about-bg-text {
   position: absolute;
 
@@ -26,7 +24,6 @@
   pointer-events: none;
 }
 
-/* Main Content */
 
 .about-content {
   position: relative;
@@ -34,8 +31,6 @@
 
   padding: 35px 0 30px;
 }
-
-/* TITLE */
 
 .about-title {
   padding-top: 0;
@@ -54,7 +49,6 @@
   line-height: 1.05;
 }
 
-/* IMAGE */
 
 .about-image-wrapper {
   width: 100%;
@@ -69,8 +63,6 @@
 
   object-fit: contain;
 }
-
-/* DESCRIPTION */
 
 .about-description {
   padding-left: 10px;
